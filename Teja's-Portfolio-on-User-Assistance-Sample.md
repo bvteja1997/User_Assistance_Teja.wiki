@@ -1,15 +1,29 @@
-# Table of Content 
-1. [My Subheading 2](My-Subheading-2)
-2. [My Subheading 3](My-Subheading-3)
-3. [My Subheading 4](My-Subheading-4)
-
-# Welcome to the User_Assistance_Teja wiki!
-## My Subheading 2
-This is the second heading
-### My Subheading 3
-This is the third heading
-#### My Subheading 4
-This is the second heading
+# India 
+India is the second-most populous country in the world with more than 1.3 billion population. It is the world's largest democratic country.
+## States in India
+Andhra Pradesh
+Telangana
+Karnataka
+Uttar Pradesh
+Tamil Nadu
+Kerala
+Assam 
+etc.
+## Languages in India
+Hindi
+Telugu
+Tamil
+Kannada
+Marathi
+Malayalam
+etc.
+### Rivers in India
+Ganga
+Yamuna
+Krishna
+Godavari
+Kaveri
+etc.
 
 ![Nature Wallpaper](https://github.com/bvteja1997/User_Assistance_Teja/blob/main/298912653590461.jpg)
 
