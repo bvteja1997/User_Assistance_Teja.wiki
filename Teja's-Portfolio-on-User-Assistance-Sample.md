@@ -5,6 +5,7 @@ This is the second heading
 This is the third heading
 #### My Subheading 4
 This is the second heading
+![Nature Wallpaper](https://github.com/bvteja1997/User_Assistance_Teja/blob/main/4K-Wallpaper%20(3).jpg)
 
 | No.1 | Country | Capital |
 --- | --- | ---
