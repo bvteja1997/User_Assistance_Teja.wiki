@@ -1,3 +1,8 @@
+# Table of Content 
+1. [My Subheading 2](My-Subheading-2)
+2. [My Subheading 3](My-Subheading-3)
+3. [My Subheading 4](My-Subheading-4)
+
 # Welcome to the User_Assistance_Teja wiki!
 ## My Subheading 2
 This is the second heading
