@@ -7,13 +7,13 @@
 # India 
 India is the second-most populous country in the world with more than 1.3 billion population. It is the world's largest democratic country.
 ## States in India
-Andhra Pradesh
-Telangana
-Karnataka
-Uttar Pradesh
-Tamil Nadu
-Kerala
-Assam 
+Andhra Pradesh,
+Telangana,
+Karnataka,
+Uttar Pradesh,
+Tamil Nadu,
+Kerala,
+Assam,
 etc.
 ## Languages in India
 Hindi
