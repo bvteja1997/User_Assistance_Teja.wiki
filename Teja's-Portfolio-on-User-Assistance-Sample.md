@@ -33,7 +33,7 @@ etc.
 
 ![Nature Wallpaper](https://github.com/bvteja1997/User_Assistance_Teja/blob/main/298912653590461.jpg)
 
-| S.No | Country | Capital |
+| S. No | Country | Capital |
 --- | --- | ---
 | 1 | India | Delhi |
 | 2 | Sri Lanka | Colombo | 
