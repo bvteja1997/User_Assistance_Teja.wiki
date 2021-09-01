@@ -31,8 +31,7 @@ Godavari
 Kaveri
 etc.
 
-![Nature Wallpaper](https://github.com/bvteja1997/User_Assistance_Teja/blob/main/298912653590461.jpg)
-
+![Artifical Intelligence](https://github.com/bvteja1997/User_Assistance_Teja/blob/main/Artifical%20Intelligence.webp)
 | S. No | Country | Capital |
 --- | --- | ---
 | 1 | India | Delhi |
